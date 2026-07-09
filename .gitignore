@@ -216,3 +216,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- snapper: generated media & OS cruft ---
+# snapper's whole job is emitting stills/clips; keep them out of the repo.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.webm
+*.flv
+*.wmv
+*.mpg
+*.mpeg
+*.ts
+*.m2ts
+
+.DS_Store
